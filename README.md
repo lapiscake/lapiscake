@@ -20,7 +20,9 @@ I'm not a trained programmer. I bring the classroom problem, the ideas and the t
 
 **Tech:** JavaScript
 
-**Published with:** Google AI Studio, straight from the browser · Cloudflare Workers
+### Published on
+
+Google AI Studio · Cloudflare Workers
 
 ### Say hello
 
