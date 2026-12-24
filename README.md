@@ -18,7 +18,9 @@ I'm not a trained programmer. I bring the classroom problem, the ideas and the t
 
 **AI:** Gemini · Claude · DeepSeek
 
-**Tech:** JavaScript · Cloudflare Workers
+**Tech:** JavaScript
+
+**Published with:** Google AI Studio, straight from the browser · Cloudflare Workers
 
 ### Say hello
 
