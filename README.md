@@ -20,4 +20,8 @@ I'm not a trained programmer. I bring the classroom problem, the ideas and the t
 
 **Tech:** JavaScript · Cloudflare Workers
 
+### Say hello
+
+[Connect with me on LinkedIn](https://www.linkedin.com/in/simkh/)
+
 Still learning Git. Kind tips are welcome!
