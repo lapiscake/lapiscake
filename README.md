@@ -16,6 +16,8 @@ I'm not a trained programmer. I bring the classroom problem, the ideas and the t
 
 ### Built with
 
-Claude Code · JavaScript · Cloudflare Workers
+**AI:** Gemini · Claude · DeepSeek
+
+**Tech:** JavaScript · Cloudflare Workers
 
 Still learning Git. Kind tips are welcome!
